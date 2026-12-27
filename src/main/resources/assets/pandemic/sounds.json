@@ -1,0 +1,32 @@
+{
+  "groan": {
+    "sounds": [
+      "pandemic:groan"
+    ]
+  },
+  "shriek": {
+    "sounds": [
+      "pandemic:shriek"
+    ]
+  },
+  "bite": {
+    "sounds": [
+      "pandemic:bite"
+    ]
+  },
+  "die": {
+    "sounds": [
+      "pandemic:die"
+    ]
+  },
+  "siren": {
+    "sounds": [
+      "pandemic:siren"
+    ]
+  },
+  "bloodnight": {
+    "sounds": [
+      "pandemic:bloodnight"
+    ]
+  }
+}
